@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile - MovieFlix</title>
+  <link rel="stylesheet" href="frontend/css/style.css">
+</head>
+<body>
+  <nav class="navbar scrolled">
+    <a href="dashboard.html" class="navbar-brand">MOVIEFLIX</a>
+    <div class="navbar-links">
+      <a href="dashboard.html">Home</a>
+      <a href="profile.html">My Profile</a>
+      <div class="user-menu" id="user-menu">
+        <div class="user-avatar" id="user-avatar"></div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="profile-container">
+    <div class="profile-header">
+      <div class="profile-avatar" id="profile-avatar"></div>
+      <div class="profile-info">
+        <h1 id="profile-name">Loading...</h1>
+        <p id="profile-email" style="color: var(--netflix-gray);"></p>
+        
+        <div class="profile-stats">
+          <div class="stat">
+            <div class="stat-value" id="movies-rated">0</div>
+            <div class="stat-label">Movies Rated</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value" id="avg-rating">0</div>
+            <div class="stat-label">Avg Rating</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value" id="favorite-genre">-</div>
+            <div class="stat-label">Favorite Genre</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile-section">
+      <h2>Recently Rated Movies</h2>
+      <div class="recommendations-grid" id="recent-movies"></div>
+    </div>
+
+    <div class="profile-section">
+      <h2>Account Settings</h2>
+      <button class="btn btn-primary" id="logout-btn" style="max-width: 200px;">
+        Sign Out
+      </button>
+    </div>
+  </div>
+
+  <script src="frontend/js/config.js"></script>
+  <script src="frontend/js/profile.js"></script>
+</body>
+</html>

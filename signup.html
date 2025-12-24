@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - MovieFlix</title>
+  <link rel="stylesheet" href="frontend/css/style.css">
+</head>
+<body>
+  <div class="auth-container" style="background-image: url('public/image.png');">
+    <div class="auth-box">
+      <h1>Sign Up</h1>
+      
+      <div id="error-container"></div>
+      
+      <form id="signup-form">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required autocomplete="email">
+        </div>
+        
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" required minlength="6" autocomplete="new-password">
+        </div>
+        
+        <div class="form-group">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" required autocomplete="name">
+        </div>
+        
+        <button type="submit" class="btn btn-primary" id="signup-btn">
+          <span id="signup-text">Create Account</span>
+          <span id="signup-loading" class="loading hidden"></span>
+        </button>
+      </form>
+      
+      <div class="auth-footer">
+        Already have an account? <a href="login.html">Sign in</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="frontend/js/config.js"></script>
+  <script src="frontend/js/auth.js"></script>
+</body>
+</html>

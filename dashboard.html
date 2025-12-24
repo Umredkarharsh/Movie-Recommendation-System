@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - MovieFlix</title>
+  <link rel="stylesheet" href="frontend/css/style.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <a href="dashboard.html" class="navbar-brand">MOVIEFLIX</a>
+    <div class="navbar-search">
+      <input type="text" id="search-input" placeholder="Search movies, genres, actors..." class="search-input">
+      <button id="search-btn" class="search-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.35-4.35"></path>
+        </svg>
+      </button>
+    </div>
+    <div class="navbar-links">
+      <a href="dashboard.html">Home</a>
+      <a href="profile.html">My Profile</a>
+      <div class="user-menu" id="user-menu">
+        <div class="user-avatar" id="user-avatar"></div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="main-content" id="main-content">
+    <!-- My Rated Movies Section -->
+    <div class="movie-section" id="rated-section" style="display: none;">
+      <div class="section-header">
+        <h2>My Rated Movies</h2>
+      </div>
+      <div class="movie-row" id="rated-movies"></div>
+    </div>
+
+    <!-- Top Rated Movies Section -->
+    <div class="movie-section">
+      <div class="section-header">
+        <h2>Top Rated Movies</h2>
+      </div>
+      <div class="movie-row" id="top-rated-movies"></div>
+    </div>
+
+    <!-- Movies by Genre Sections -->
+    <div id="genre-sections"></div>
+
+    <!-- Recommendations Section -->
+    <div class="recommendation-section">
+      <div class="recommendation-header">
+        <h2>Recommended For You</h2>
+        <button class="btn btn-generate" id="generate-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+          </svg>
+          <span id="generate-text">Get Recommendations</span>
+          <span id="generate-loading" class="loading hidden"></span>
+        </button>
+      </div>
+      
+      <div id="recommendations-container">
+        <div class="empty-state">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+          </svg>
+          <p>Rate some movies to get personalized recommendations!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="frontend/js/config.js"></script>
+  <script src="frontend/js/dashboard.js"></script>
+</body>
+</html>
